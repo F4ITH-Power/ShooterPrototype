@@ -1,0 +1,55 @@
+# =========================
+# Unreal Engine 5
+# =========================
+
+# Binaries and build artifacts
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal config cache
+.vs/
+.vscode/
+
+# UE generated files
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.VC.db
+*.VC.opendb
+
+# Unreal logs and temp
+*.log
+*.tmp
+*.uatbuildrecord
+
+# =========================
+# Rider / JetBrains
+# =========================
+
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.iml
+*.ipr
+*.iws
+
+# Rider caches
+.idea_modules/
+cmake-build-*/
+
+# =========================
+# OS trash
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# ========
+
+# Source/
+# Config/
+# .uproject
